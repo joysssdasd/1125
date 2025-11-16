@@ -1,0 +1,1 @@
+# 执行计划\n1. 搜索历史+模糊搜索后端：search_history表、search_posts函数及索引。\n2. 前端搜索体验：use-debounce、SearchPanel、HomePage改造（RPC、历史、无限滚动、UI）。\n3. AI Edge Function：模式区分、批量插入、积分逻辑、100条性能。\n4. AIBatchPublish组件：模式信息、积分提示、解析摘要、批量编辑。\n5. AdminPage/PublishPage接入并UI优化。\n6. 页面整体响应式与体验优化。
